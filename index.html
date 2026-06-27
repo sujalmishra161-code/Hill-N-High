@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HILL 'N' HIGH | Snowhouse & Rooftop Restro | Prayagraj</title>
+  <meta name="description" content="HILL 'N' HIGH Snowhouse & Rooftop Restro in Civil Lines, Prayagraj. Enjoy a subzero snow wonder world or dine under the stars. 100% Pure Vegetarian.">
+  
+  <!-- Modern Color Scheme Metadata -->
+  <meta name="color-scheme" content="light dark">
+  
+  <!-- Inline FOUC prevention script (Themes: Light = Snowhouse, Dark = Rooftop) -->
+  <script>
+    {
+      const colorScheme = localStorage.getItem("color-scheme");
+      if (colorScheme) {
+        document.querySelector('meta[name="color-scheme"]').content = colorScheme;
+        document.documentElement.classList.add(colorScheme);
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Purely decorative visual scroll progress bar -->
+  <div id="progress" aria-hidden="true"></div>
+
+  <!-- Header & Navigation -->
+  <header class="main-header">
+    <div class="nav-container">
+      <a href="#" class="logo" aria-label="Hill N High Restaurant Home">
+        <span class="logo-accent">Hill</span>'N'High
+      </a>
+      
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">Our Story</a></li>
+          <li><a href="#ambiance" class="nav-link">Ambiance</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#reserve" class="nav-link">Book A Table</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Theme Switcher Button (Toggles: Snowhouse Light vs Rooftop Dark) -->
+      <button id="theme-toggle" class="theme-btn" aria-label="Switch between Snowhouse (Light) and Rooftop (Dark) Ambiance">
+        <span class="theme-icon-wrapper">
+          <!-- Moon Icon (represents Rooftop Evening Mode) -->
+          <svg class="theme-icon moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <!-- Sun Icon (represents Snowhouse Day/Light Mode) -->
+          <svg class="theme-icon sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Wrapper -->
+  <main class="content-wrapper">
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">100% Pure Vegetarian</div>
+          <h1 class="hero-title">
+            Where Winter Meets the <span class="gradient-text">Starlit Sky</span>
+          </h1>
+          <p class="hero-subtitle">
+            HILL 'N' HIGH brings Prayagraj a unique dual dining experience. Dine inside our magical subzero <strong>Snowhouse Bistro</strong> or enjoy the breeze under the stars at our premium <strong>Rooftop Restro</strong>.
+          </p>
+          <div class="hero-actions">
+            <a href="#reserve" class="btn btn-primary">
+              Book A Table
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#menu" class="btn btn-secondary">Explore Menu</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-blob-container">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <!-- Showcase Image of Rooftop Restro (Generated Hero Image) -->
+            <div class="visual-card-image">
+              <img src="assets/hero.jpg" alt="Hill N High Rooftop Restro Night Ambiance" class="featured-ambiance-img">
+              <div class="image-label">Rooftop Restro - Civil Lines</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="about-section scroll-reveal" id="about">
+      <div class="section-header">
+        <h2 class="section-title">Our Story</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="lead">
+            Crafting gourmet memories in the heart of Civil Lines, Prayagraj.
+          </p>
+          <p>
+            Established as a culinary landmark, HILL 'N' HIGH offers a gastronomy getaway unlike any other. Opposite St. Joseph's College, we invite you to choose your world: step inside our subzero interior designed with frozen canopies and snowy benches, or climb up to our open-air rooftop terrace overlooking Tashkent Marg.
+          </p>
+          <p>
+            Our kitchen is dedicated to 100% pure vegetarian excellence, blending traditional North Indian, Chinese, Continental, and Mocktail recipes with contemporary flair.
+          </p>
+        </div>
+        <div class="about-stats-grid">
+          <div class="stat-card">
+            <h3 class="stat-number">100%</h3>
+            <p class="stat-label">Pure Veg Kitchen</p>
+          </div>
+          <div class="stat-card">
+            <h3 class="stat-number">-5°C</h3>
+            <p class="stat-label">Snowhouse Temperature</p>
+          </div>
+          <div class="stat-card">
+            <h3 class="stat-number">5 Stars</h3>
+            <p class="stat-label">Rooftop Ambiance</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ambiance Showcase Section -->
+    <section class="ambiance-section scroll-reveal" id="ambiance">
+      <div class="section-header">
+        <h2 class="section-title">Double Ambiance Experience</h2>
+        <div class="section-line"></div>
+      </div>
+      
+      <div class="ambiance-grid">
+        <!-- Ambiance Card 1 -->
+        <article class="ambiance-card">
+          <div class="ambiance-img-box">
+            <img src="assets/snowhouse.jpg" alt="Snowhouse Bistro Indoor Cozy Ambiance">
+            <div class="ambiance-badge">Snowhouse (Indoor)</div>
+          </div>
+          <div class="ambiance-info">
+            <h3>Cozy Winter Wonderland</h3>
+            <p>Escape the Prayagraj heat! Step into our subzero snow bistro featuring real icy aesthetics, snowy decorations, and ambient blue light configurations. Perfect for hot afternoons and family celebrations.</p>
+          </div>
+        </article>
+
+        <!-- Ambiance Card 2 -->
+        <article class="ambiance-card">
+          <div class="ambiance-img-box">
+            <img src="assets/hero.jpg" alt="Rooftop Restro Open Air Starry Night Ambiance">
+            <div class="ambiance-badge">Rooftop Restro (Outdoor)</div>
+          </div>
+          <div class="ambiance-info">
+            <h3>Dine Under the Stars</h3>
+            <p>Ascend to our open-air garden terrace. Outfitted with warm golden bulbs, comfortable sofa layouts, live acoustic music, and views of Civil Lines, it offers a romantic evening setting.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Menu Section -->
+    <section class="menu-section scroll-reveal" id="menu">
+      <div class="section-header">
+        <h2 class="section-title">Explore Our Menu</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <!-- Menu Filtration Tabs -->
+      <div class="projects-filter-bar">
+        <button class="filter-tab active" data-filter="all">All Dishes</button>
+        <button class="filter-tab" data-filter="starter">Starters</button>
+        <button class="filter-tab" data-filter="main">Mains</button>
+        <button class="filter-tab" data-filter="drinks">Drinks & Desserts</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="projects-grid">
+        <!-- Item 1 (Uses Generated Dish Image) -->
+        <article class="project-card" data-category="starter" data-project-id="paneer">
+          <div class="card-image-box">
+            <img src="assets/dish.jpg" alt="Paneer Tikka Shaslik gourmet platter" class="menu-food-img">
+            <div class="project-category-badge">Chef Special</div>
+          </div>
+          <div class="card-info">
+            <h3 class="project-card-title">Paneer Tikka Shaslik</h3>
+            <p class="project-card-desc">Gourmet cottage cheese chunks marinated in spiced yoghurt, clay-oven grilled with bell peppers and onions. served on skewers with mint chutney.</p>
+            <button class="btn-card-action" aria-haspopup="dialog">
+              View Details
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="card-icon">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Item 2 -->
+        <article class="project-card" data-category="main" data-project-id="pizza">
+          <div class="card-image-box">
+            <div class="card-placeholder-gradient app-gradient">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="placeholder-svg">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="2" x2="12" y2="22"></line>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+              </svg>
+            </div>
+            <div class="project-category-badge">Mains</div>
+          </div>
+          <div class="card-info">
+            <h3 class="project-card-title">Hill 'N' High Special Pizza</h3>
+            <p class="project-card-desc">A crispy hand-stretched crust loaded with wild button mushrooms, sweet capsicums, black olives, jalapenos, and melted premium mozzarella cheese.</p>
+            <button class="btn-card-action" aria-haspopup="dialog">
+              View Details
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="card-icon">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Item 3 -->
+        <article class="project-card" data-category="drinks" data-project-id="mocktail">
+          <div class="card-image-box">
+            <div class="card-placeholder-gradient tool-gradient">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="placeholder-svg">
+                <path d="M12 2v20M5 5h14M12 12L5 5M12 12l7-7"/>
+              </svg>
+            </div>
+            <div class="project-category-badge">Drinks</div>
+          </div>
+          <div class="card-info">
+            <h3 class="project-card-title">Blue Mountain Fizz</h3>
+            <p class="project-card-desc">A refreshing subzero mocktail made of premium blue curacao syrup, freshly squeezed lime juice, carbonated mineral fizz, topped with whipped coconut cream.</p>
+            <button class="btn-card-action" aria-haspopup="dialog">
+              View Details
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="card-icon">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Item 4 -->
+        <article class="project-card" data-category="main" data-project-id="dal">
+          <div class="card-image-box">
+            <div class="card-placeholder-gradient css-gradient">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="placeholder-svg">
+                <path d="M12 3v18M3 12h18"/>
+              </svg>
+            </div>
+            <div class="project-category-badge">Mains</div>
+          </div>
+          <div class="card-info">
+            <h3 class="project-card-title">Dal Makhani Bukhara</h3>
+            <p class="project-card-desc">Slow-cooked black lentils cooked overnight on clay ovens with rich dairy cream, salted butter, and fresh pureed vine-ripened tomatoes.</p>
+            <button class="btn-card-action" aria-haspopup="dialog">
+              View Details
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="card-icon">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Native Dialog Modal (Shared Food Details Modal) -->
+    <dialog id="project-dialog" aria-modal="true" class="project-modal">
+      <div class="modal-card">
+        <header class="modal-header">
+          <h2 id="modal-project-title" class="modal-title">Gourmet Details</h2>
+          <button id="modal-close-btn" class="modal-close-btn" aria-label="Close modal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="close-icon">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </header>
+        <div class="modal-body">
+          <!-- Modals show a decorative media container or gradient -->
+          <div id="modal-project-media" class="modal-media-box">
+            <!-- Populated dynamically via JS -->
+          </div>
+          <div class="modal-details-grid">
+            <div class="modal-description-column">
+              <h3>Description</h3>
+              <p id="modal-project-desc">Description of dish...</p>
+              <h3>Fresh Ingredients</h3>
+              <ul id="modal-project-features" class="modal-features-list">
+                <!-- Ingredients dynamically inserted -->
+              </ul>
+            </div>
+            <div class="modal-meta-column">
+              <div class="meta-item">
+                <span class="meta-label">Course</span>
+                <span id="modal-project-category" class="meta-val">Starter</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Chef Rating</span>
+                <span id="modal-project-client" class="meta-val">⭐⭐⭐⭐⭐</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Allergens</span>
+                <div id="modal-project-tech" class="meta-tech-list">
+                  <!-- Allergens tags inserted dynamically -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Table Reservation Section -->
+    <section class="reservation-section scroll-reveal" id="reserve">
+      <div class="section-header">
+        <h2 class="section-title">Reserve A Table</h2>
+        <div class="section-line"></div>
+      </div>
+      
+      <div class="reservation-wrapper">
+        <div class="reserve-content">
+          <h3>Secure Your Spot</h3>
+          <p class="reserve-tagline">Dine in the chilling subzero snow house or enjoy breezy skyline heights at our rooftop.</p>
+          
+          <form class="contact-form" id="reserve-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" id="reserve-name" required placeholder=" " class="form-input">
+                <label for="reserve-name" class="form-label">Full Name</label>
+                <span class="error-msg">Full name is required.</span>
+              </div>
+              <div class="form-group">
+                <input type="tel" id="reserve-phone" required pattern="^[6-9]\d{9}$" placeholder=" " class="form-input">
+                <label for="reserve-phone" class="form-label">Phone Number (10-Digit)</label>
+                <span class="error-msg">Enter a valid 10-digit Indian phone number.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <input type="date" id="reserve-date" required class="form-input">
+                <label for="reserve-date" class="form-label">Reservation Date</label>
+                <span class="error-msg">Please select a valid date.</span>
+              </div>
+              <div class="form-group">
+                <select id="reserve-time" required class="form-input">
+                  <option value="" disabled selected hidden></option>
+                  <option value="12:00 PM">12:00 PM (Lunch)</option>
+                  <option value="1:30 PM">1:30 PM (Lunch)</option>
+                  <option value="3:00 PM">3:00 PM (Lunch)</option>
+                  <option value="7:00 PM">7:00 PM (Dinner)</option>
+                  <option value="8:30 PM">8:30 PM (Dinner)</option>
+                  <option value="10:00 PM">10:00 PM (Dinner)</option>
+                </select>
+                <label for="reserve-time" class="form-label">Dining Slot</label>
+                <span class="error-msg">Please select a time slot.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <select id="reserve-guests" required class="form-input">
+                  <option value="" disabled selected hidden></option>
+                  <option value="1-2 Guests">1 - 2 Guests</option>
+                  <option value="3-4 Guests">3 - 4 Guests</option>
+                  <option value="5-6 Guests">5 - 6 Guests</option>
+                  <option value="7+ Guests (Party)">7+ Guests (Party)</option>
+                </select>
+                <label for="reserve-guests" class="form-label">Number of Guests</label>
+                <span class="error-msg">Please specify the guest count.</span>
+              </div>
+              <div class="form-group">
+                <select id="reserve-area" required class="form-input">
+                  <option value="" disabled selected hidden></option>
+                  <option value="Snowhouse Bistro">Snowhouse Bistro (Subzero Indoor)</option>
+                  <option value="Rooftop Restro">Rooftop Restro (Open-Air Deck)</option>
+                </select>
+                <label for="reserve-area" class="form-label">Seating Preference</label>
+                <span class="error-msg">Please choose a seating area.</span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span>Confirm Table Booking</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </button>
+
+            <!-- Table Status Confirm Indicator -->
+            <div id="reserve-status" class="form-status-alert hidden" role="alert"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="contact-section scroll-reveal" id="contact">
+      <div class="section-header">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Plan a visit or banquet celebration.</h3>
+          <p>
+            For corporate bookings, birthday celebrations in the Snowhouse, or rooftop private dinners, please fill out the enquiry form or reach us via phone.
+          </p>
+          <div class="contact-methods">
+            <div class="contact-method">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="contact-icon-svg">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>7/5, Tashkent Marg, near Shakuntala Hospital, Civil Lines, Prayagraj, UP 211001</span>
+            </div>
+            <div class="contact-method">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="contact-icon-svg">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span>+91 92354 01920</span>
+            </div>
+            <div class="contact-method">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="contact-icon-svg">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span>Open Daily: 11:00 AM - 11:00 PM</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- General Enquiry Form -->
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="form-name" required placeholder=" " class="form-input">
+              <label for="form-name" class="form-label">Your Name</label>
+              <span class="error-msg">Name is required.</span>
+            </div>
+            <div class="form-group">
+              <input type="email" id="form-email" required placeholder=" " class="form-input">
+              <label for="form-email" class="form-label">Email Address</label>
+              <span class="error-msg">Enter a valid email address.</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <input type="text" id="form-subject" required placeholder=" " class="form-input">
+            <label for="form-subject" class="form-label">Subject (e.g. Birthday Event)</label>
+            <span class="error-msg">Subject is required.</span>
+          </div>
+          <div class="form-group">
+            <textarea id="form-message" required placeholder=" " class="form-textarea" rows="4"></textarea>
+            <label for="form-message" class="form-label">Enquiry Message</label>
+            <span class="error-msg">Message is required.</span>
+          </div>
+          
+          <button type="submit" class="btn btn-primary btn-submit">
+            <span>Send Enquiry</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+          
+          <div id="form-status" class="form-status-alert hidden" role="alert"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <p class="footer-copyright">&copy; 2026 HILL 'N' HIGH. All rights reserved. 100% Pure Veg.</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="Facebook" class="social-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="Instagram" class="social-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JS file -->
+  <script src="app.js"></script>
+</body>
+</html>
